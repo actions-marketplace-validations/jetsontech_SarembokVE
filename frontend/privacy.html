@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="canonical" href="https://sarembok.com/privacy">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy &amp; Data Security · SarembokVE</title>
+    <meta name="description" content="How SarembokVE handles browser sessions, saved data, access requests and deletion.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #030508;
+            --bg-surface: #0a0e18;
+            --bg-elevated: #12192a;
+            --bg-card: rgba(255, 255, 255, 0.025);
+            --border-default: rgba(255, 255, 255, 0.08);
+            --accent: #38bdf8;
+            --accent-dim: rgba(56, 189, 248, 0.12);
+            --green: #10b981;
+            --green-dim: rgba(16, 185, 129, 0.12);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --font-display: 'Chakra Petch', sans-serif;
+            --font-sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background: var(--bg-base);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            font-size: 15px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8, 10, 15, 0.85);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-default);
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 28px;
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-primary);
+        }
+
+        .header-logo {
+            font-family: var(--font-display);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--accent);
+        }
+
+        .header-nav { display: flex; align-items: center; gap: 20px; }
+        .nav-link { color: var(--text-secondary); text-decoration: none; font-size: 13px; font-weight: 500; transition: color 0.15s ease; }
+        .nav-link:hover, .nav-link.active { color: var(--accent); }
+
+        .btn-console {
+            background: linear-gradient(135deg, #0284c7, #38bdf8);
+            color: #030508;
+            font-weight: 600;
+            font-size: 13px;
+            padding: 6px 16px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            box-shadow: 0 0 16px rgba(56, 189, 248, 0.3);
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 56px 24px 96px;
+        }
+
+        h1 {
+            font-family: var(--font-display);
+            font-size: 34px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .effective-date {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .policy-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-default);
+            border-radius: var(--radius-lg);
+            padding: 36px 40px;
+            margin-bottom: 32px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            font-family: var(--font-display);
+            font-size: 20px;
+            font-weight: 600;
+            color: #fff;
+            margin: 32px 0 14px;
+        }
+
+        h2:first-of-type { margin-top: 0; }
+
+        p { color: var(--text-secondary); margin-bottom: 16px; }
+
+        ul { color: var(--text-secondary); padding-left: 20px; margin-bottom: 18px; }
+        li { margin-bottom: 8px; }
+
+        .commitment-banner {
+            background: var(--green-dim);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            border-radius: var(--radius-md);
+            padding: 20px 24px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .commitment-icon { font-size: 24px; line-height: 1; }
+        .commitment-title { font-weight: 600; color: #fff; margin-bottom: 4px; font-size: 15px; }
+        .commitment-text { font-size: 13.5px; color: #a7f3d0; margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="/" class="header-brand">
+            <span class="header-logo">SAREMBOK VE</span>
+        </a>
+        <nav class="header-nav">
+            <a href="/" class="nav-link">Console</a>
+            <a href="/projects" class="nav-link">Projects &amp; Walkthroughs</a>
+            <a href="/docs" class="nav-link">Documentation</a>
+            <a href="/privacy" class="nav-link active">Privacy</a>
+            <a href="/terms" class="nav-link">Terms</a>
+            <a href="https://github.com/jetsontech/SarembokVE" target="_blank" rel="noopener" class="nav-link">GitHub ↗</a>
+            <a href="/" class="btn-console">Launch Console →</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Privacy Policy &amp; Security Architecture</h1>
+        <div class="effective-date">Last Updated: October 17, 2026 · Sovereign Enterprise Standard</div>
+
+        <div class="commitment-banner">
+            <span class="commitment-icon">🛡️</span>
+            <div>
+                <div class="commitment-title">Our Immutable Data Guarantee</div>
+                <p class="commitment-text">SarembokVE does not sell customer data, does not monetize queries or crawled schemas, and never uses private client communications or reverse-engineered specifications to train public frontier AI models.</p>
+            </div>
+        </div>
+
+        <div class="policy-card">
+            <h2>1. Browser sessions and API checks</h2>
+            <p>Web audits may use a shared Chromium service to inspect authorized targets. Persistent browser sessions can retain cookies and local storage across requests. Close the session when finished. Some unauthenticated specification results can be cached for up to 30 minutes. Keep sensitive data and credentials out of target URLs.</p>
+
+            <h2>2. Information Collection &amp; Processing Scope</h2>
+            <p>SarembokVE collects only the operational data strictly necessary to provide verification and compute orchestration services:</p>
+            <ul>
+                <li><strong>Session Identifiers:</strong> Ephemeral session tokens issued by the <code>/session</code> broker with a configurable lifetime. The reference default is one hour.</li>
+                <li><strong>Target URLs for Auditing:</strong> The specific public web targets requested by users for OpenAPI schema extraction and TypeScript contract generation.</li>
+                <li><strong>Saved memory:</strong> Episodic memories explicitly stored via user prompts (e.g., <code>remember that ...</code>). Saved memory can be managed through the Memory Rail.</li>
+                <li><strong>Worker reports:</strong> Workers can report hardware details such as GPU model and memory for workload routing. These reports do not establish independent hardware verification.</li>
+            </ul>
+
+            <h2>3. Cryptographic Transmission &amp; Edge Protection</h2>
+            <p>Use the HTTPS site when accessing SarembokVE.</p>
+
+            <h2>4. Data Access and Deletion Requests</h2>
+            <p>You can request access to or deletion of personal data by contacting <a href="mailto:security@sarembok.com">security@sarembok.com</a>. Please describe the request without including sensitive information.</p>
+            <ul>
+                <li><strong>Deletion:</strong> Chat history and saved memory have separate controls. Retention can differ between active records, logs, backups, and copies held by service providers.</li>
+                <li><strong>Specification export:</strong> The <code>/api/spec/export</code> endpoint requires an authorized target. It can run a new extraction, so the result may differ from a prior observation. It does not export personal account records.</li>
+            </ul>
+
+            <h2>5. Contact &amp; Security Auditing</h2>
+            <p>For enterprise security inquiries or vulnerability disclosures, contact the security engineering team at <a href="mailto:security@sarembok.com" style="color:var(--accent);text-decoration:none;">security@sarembok.com</a>.</p>
+        </div>
+    </div>
+</body>
+</html>
